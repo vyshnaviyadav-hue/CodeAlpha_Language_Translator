@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Language Translator</title>
+</head>
+<body>
+
+    <h2>Language Translator</h2>
+
+    <form method="POST">
+
+        <label>Enter Text:</label><br>
+        <textarea name="text" rows="5" cols="50" required></textarea>
+
+        <br><br>
+
+        <label>Source Language Code:</label><br>
+        <input type="text" name="source" placeholder="en" required>
+
+        <br><br>
+
+        <label>Target Language Code:</label><br>
+        <input type="text" name="target" placeholder="te" required>
+
+        <br><br>
+
+        <button type="submit">Translate</button>
+
+    </form>
+
+    {% if translated_text %}
+    <h3>Translated Text:</h3>
+    <p>{{ translated_text }}</p>
+    {% endif %}
+
+</body>
+</html>
